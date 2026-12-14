@@ -5,7 +5,7 @@
 
 Ссылки
 [Сайт на GitHub Pages](url)
-[Проект в Figma]([url](https://www.figma.com/design/73tUHxTGYRsR78GXmeCmXI/сайт?node-id=0-1&p=f&t=OHW6I0m1YV2p0xC8-0))
+[Проект в Figma]((https://www.figma.com/design/73tUHxTGYRsR78GXmeCmXI/сайт?node-id=0-1&p=f&t=OHW6I0m1YV2p0xC8-0)
 
 Страницы сайта
 Главная	index.html	
