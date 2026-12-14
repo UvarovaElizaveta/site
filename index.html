@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>YogaFlow — студия йоги</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header" id="about">
+        <div class="container header__inner">
+
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="Логотип YogaFlow" class="logo__image">
+                <span class="logo__text">YogaFlow</span>
+            </a>
+
+            <nav class="navigation">
+                <a href="shedule.html">Расписание</a>
+                <a href="#directions">Направления</a>
+                <a href="trainers.html">Тренеры</a>
+                <a href="#about">О студии</a>
+                <a href="#prices">Цены</a>
+            </nav>
+
+            <a href="booking.html" class="header__button">
+                Записаться
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+            <div class="container hero_in">
+
+                <div class="hero_cont">
+
+                    <p class="hero__subtitle">
+                        ЙОГА В САНКТ-ПЕТЕРБУРГЕ
+                    </p>
+
+                    <h1>
+                        Йога для тела<br>
+                        и сознания
+                    </h1>
+
+                    <p class="hero__description">
+                        Найдите занятие, которое подходит
+                        именно Вам. Забота о себе — это просто.
+                    </p>
+
+                    <a href="shedule.html" class="hero__button">
+                        Записаться
+                    </a>
+
+                </div>
+
+                <div class="hero_img">
+                    <img src="images/hero-yoga.jpg"
+                         alt="Девушка занимается йогой">
+                </div>
+
+            </div>
+        </section>
+
+
+        <!--ближайшие занятия-->
+        <section class="schedule section" id="schedule">
+            <div class="container">
+
+                <div class="section__heading">
+                    <h2>Ближайшие занятия</h2>
+                    <a href="shedule.html" class="section__link">
+                        Все занятия →
+                    </a>
+                </div>
+
+                <div class="schedule__list">
+
+                    <article class="schedule-card">
+                        <div class="schedule-card__image">
+                            <img src="images/class-1.png" alt="Занятие йогой">
+                        </div>
+
+                        <div class="schedule-card__content">
+                            <h3>Виньяса-флоу</h3>
+                            <p>10:00 – 11:00</p>
+                            <p>Ирина Волкова</p>
+                            <span>Йога с утра</span>
+                        </div>
+                    </article>
+
+                    <article class="schedule-card">
+                        <div class="schedule-card__image">
+                            <img src="images/class-2.png" alt="Занятие хатха-йогой">
+                        </div>
+
+                        <div class="schedule-card__content">
+                            <h3>Хатха-йога</h3>
+                            <p>12:00 – 13:00</p>
+                            <p>Мария Кузнецова</p>
+                            <span>мягкая практика</span>
+                        </div>
+                    </article>
+
+                    <article class="schedule-card">
+                        <div class="schedule-card__image">
+                            <img src="images/class-3.png" alt="Занятие инь-йогой">
+                        </div>
+
+                        <div class="schedule-card__content">
+                            <h3>Инь-йога</h3>
+                            <p>18:00 – 19:00</p>
+                            <p>Анна Дмитриева</p>
+                            <span>Йога с утра</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- направления йоги -->
+        <section class="directions section" id="directions">
+            <div class="container">
+
+                <div class="section__heading">
+                    <h2>Направления йоги</h2>
+                    <a href="#directions" class="section__link">
+                        Все направления →
+                    </a>
+                </div>
+
+                <div class="directions__list">
+
+                    <article class="direction-card">
+                        <h3>Виньяса-флоу</h3>
+                        <a href="shedule.html">Подробнее</a>
+                    </article>
+
+                    <article class="direction-card">
+                        <h3>Хатха-йога</h3>
+                        <a href="shedule.html">Подробнее</a>
+                    </article>
+
+                    <article class="direction-card">
+                        <h3>Инь-йога</h3>
+                        <a href="shedule.html">Подробнее</a>
+                    </article>
+
+                    <article class="direction-card">
+                        <h3>Йога для начинающих</h3>
+                        <a href="shedule.html"">Подробнее</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- тренеры -->
+        <section class="trainers section" id="trainers">
+            <div class="container">
+
+                <div class="section__heading">
+                    <h2>Наши тренеры</h2>
+                    <a href="trainers.html" class="section__link">
+						Все тренеры →
+					</a>
+                </div>
+
+                <div class="trainers__list">
+
+                    <article class="trainer-card">
+                        <div class="trainer-card__info">
+                            <img src="images/trainer-1.png" alt="Мария Иванова">
+                            <div>
+                                <h3>Мария Иванова</h3>
+                                <p>Опыт: 7 лет</p>
+                                <span>хатха-йога</span>
+                            </div>
+                        </div>
+                        <a href="shedule.html">Занятия тренера</a>
+                    </article>
+
+                    <article class="trainer-card">
+                        <div class="trainer-card__info">
+                            <img src="images/trainer-2.png" alt="Мария Кузнецова">
+                            <div>
+                                <h3>Мария Кузнецова</h3>
+                                <h3>Мария Кузнецова</h3>
+                                <p>Опыт: 5 лет</p>
+                                <span>Виньяса-флоу</span>
+                            </div>
+                        </div>
+                        <a href="shedule.html">Занятия тренера</a>
+                    </article>
+
+                    <article class="trainer-card">
+                        <div class="trainer-card__info">
+                            <img src="images/trainer-3.png" alt="Анна Дмитриева">
+                            <div>
+                                <h3>Анна Дмитриева</h3>
+                                <p>Опыт: 6 лет</p>
+                                <span>инь-йога</span>
+                            </div>
+                        </div>
+                        <a href="shedule.html">Занятия тренера</a>
+                    </article>
+
+                    <article class="trainer-card">
+                        <div class="trainer-card__info">
+                            <img src="images/trainer-4.png" alt="Иван Петров">
+                            <div>
+                                <h3>Иван Петров</h3>
+                                <p>Опыт: 3 года</p>
+                                <span>йога для начинающих</span>
+                            </div>
+                        </div>
+                        <a href="shedule.html">Занятия тренера</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- преимущества -->
+        <section class="advantages section" id="prices">
+            <div class="container">
+
+                <h2>Почему YogaFlow</h2>
+
+                <div class="advantages__list">
+
+                    <article class="advantage-card">
+                        <div class="advantage-card__icon">✦</div>
+                        <h3>Удобное расписание</h3>
+                    </article>
+
+                    <article class="advantage-card">
+                        <div class="advantage-card__icon">♡</div>
+                        <h3>Опытные тренеры</h3>
+                    </article>
+
+                    <article class="advantage-card">
+                        <div class="advantage-card__icon">✿</div>
+                        <h3>Небольшие группы</h3>
+                    </article>
+
+                    <article class="advantage-card">
+                        <div class="advantage-card__icon">☼</div>
+                        <h3>Уютная студия</h3>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- футер -->
+    <footer class="footer">
+        <div class="container footer__inner">
+
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="" class="logo__image">
+                <span class="logo__text">YogaFlow</span>
+            </a>
+
+            <div class="footer__links">
+                <a href="https://vk.ru/oxxxyliza" target="_blank">Контакты</a>
+                <a href="#about">О студии</a>
+                <a href="shedule.html">Расписание</a>
+            </div>
+
+            <div class="footer__social">
+                <a href="#">Соцсети</a>
+                <a href="#">ВКонтакте</a>
+                <a href="#">Telegram</a>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

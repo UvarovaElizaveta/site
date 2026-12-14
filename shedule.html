@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>YogaFlow — Расписание</title>
+	
+	<link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+	<script src="js/schedule.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__inner">
+
+            <a href="index.html" class="logo">
+                <img src="images/logo.png"
+                     alt="Логотип YogaFlow"
+                     class="logo__image">
+
+                <span class="logo__text">YogaFlow</span>
+            </a>
+
+            <nav class="navigation">
+                <a href="schedule.html">Расписание</a>
+                <a href="index.html#directions">Направления</a>
+                <a href="trainers.html">Тренеры</a>
+                <a href="index.html#about">О студии</a>
+                <a href="index.html#prices">Цены</a>
+            </nav>
+
+            <a href="#schedule-list" class="header__button">
+                Записаться
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <section class="schedule-page">
+
+            <div class="container">
+
+                <div class="schedule-page__heading">
+
+                    <h1>Расписание занятий</h1>
+
+                    <p>
+                        Выберите удобную дату и направление,
+                        которое подходит Вам
+                    </p>
+
+                </div>
+
+
+                <!-- Выбор дня недели -->
+                <div class="week-slider">
+
+                    <button class="week-slider__arrow" type="button">
+                        &lt;
+                    </button>
+
+                    <div class="week-slider__days">
+
+                        <button class="week-day" type="button">
+                            <span>Пн</span>
+                            <span>06.10</span>
+                        </button>
+
+                        <button class="week-day active" type="button">
+                            <span>Вт</span>
+                            <span>07.10</span>
+                        </button>
+
+                        <button class="week-day" type="button">
+                            <span>Ср</span>
+                            <span>08.10</span>
+                        </button>
+
+                        <button class="week-day" type="button">
+                            <span>Чт</span>
+                            <span>09.10</span>
+                        </button>
+
+                        <button class="week-day" type="button">
+                            <span>Пт</span>
+                            <span>10.10</span>
+                        </button>
+
+                        <button class="week-day" type="button">
+                            <span>Сб</span>
+                            <span>11.10</span>
+                        </button>
+
+                        <button class="week-day" type="button">
+                            <span>Вс</span>
+                            <span>12.10</span>
+                        </button>
+
+                    </div>
+
+                    <button class="week-slider__arrow" type="button">
+                        &gt;
+                    </button>
+
+                </div>
+
+
+                <!-- Фильтры -->
+                
+<div class="schedule-filters">
+
+    <label class="schedule-filter">
+
+        <span>Направление</span>
+
+        <select id="direction-filter">
+            <option value="all">Все направления</option>
+            <option value="vinyasa">Виньяса-флоу</option>
+            <option value="hatha">Хатха-йога</option>
+            <option value="yin">Инь-йога</option>
+            <option value="beginner">Йога для начинающих</option>
+        </select>
+
+    </label>
+
+
+    <label class="schedule-filter">
+
+        <span>Уровень</span>
+
+        <select id="level-filter">
+            <option value="all">Все уровни</option>
+            <option value="beginner">Начальный уровень</option>
+            <option value="middle">Средний уровень</option>
+            <option value="advanced">Продвинутый уровень</option>
+        </select>
+
+    </label>
+
+
+    <p class="schedule-filters__hint">
+        Поиск по направлению на тренера
+    </p>
+
+</div>
+
+
+                <!-- Список занятий -->
+                <div class="schedule-page__list" id="schedule-list">
+
+
+                    <!-- Первое занятие -->
+                    <article class="schedule-page-card"
+						data-direction="vinyasa"
+						data-level="beginner">
+
+                        <div class="schedule-page-card__image">
+                            <img src="images/class-3.png"
+                                 alt="Занятие виньяса-йогой">
+                        </div>
+
+                        <div class="schedule-page-card__content">
+
+                            <h3>Виньяса-йога</h3>
+
+                            <p>10:00 – 11:00</p>
+
+                            <p>Анна Кузнецова</p>
+
+                            <span>Начальный уровень</span>
+
+                        </div>
+
+                        <a href="trainers.html"
+                           class="schedule-page-card__button">
+                            Подробнее
+                        </a>
+
+                    </article>
+
+
+                    <!-- Второе занятие -->
+                    <article class="schedule-page-card"
+						data-direction="hatha"
+						data-level="beginner">
+
+                        <div class="schedule-page-card__image">
+                            <img src="images/class-2.png"
+                                 alt="Занятие хатха-йогой">
+                        </div>
+
+                        <div class="schedule-page-card__content">
+
+                            <h3>Хатха-йога</h3>
+
+                            <p>12:00 – 13:00</p>
+
+                            <p>Мария Кузнецова</p>
+
+                            <span>Начальный уровень</span>
+
+                        </div>
+
+                        <a href="trainers.html"
+                           class="schedule-page-card__button">
+                            Подробнее
+                        </a>
+
+                    </article>
+
+
+                    <!-- Третье занятие -->
+                    <article class="schedule-page-card"
+						data-direction="yin"
+						data-level="middle">
+
+                        <div class="schedule-page-card__image">
+                            <img src="images/class-3.png"
+                                 alt="Занятие инь-йогой">
+                        </div>
+
+                        <div class="schedule-page-card__content">
+
+                            <h3>Инь-йога</h3>
+
+                            <p>18:00 – 19:00</p>
+
+                            <p>Анна Дмитриева</p>
+
+                            <span>Средний уровень</span>
+
+                        </div>
+
+                        <a href="trainers.html"
+                           class="schedule-page-card__button">
+                            Подробнее
+                        </a>
+
+                    </article>
+
+
+                    <!-- Четвёртое занятие -->
+                    <article class="schedule-page-card"
+						data-direction="beginner"
+						data-level="beginner">
+
+                        <div class="schedule-page-card__image">
+                            <img src="images/class-1.png"
+                                 alt="Йога для начинающих">
+                        </div>
+
+                        <div class="schedule-page-card__content">
+
+                            <h3>Йога для начинающих</h3>
+
+                            <p>19:00 – 20:00</p>
+
+                            <p>Иван Петров</p>
+
+                            <span>Начальный уровень</span>
+
+                        </div>
+
+                        <a href="trainers.html"
+                           class="schedule-page-card__button">
+                            Подробнее
+                        </a>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+
+        <div class="container footer__inner">
+
+            <a href="index.html" class="logo">
+                <img src="images/logo.png"
+                     alt="Логотип YogaFlow"
+                     class="logo__image">
+
+                <span class="logo__text">YogaFlow</span>
+            </a>
+
+            <div class="footer__links">
+                <a href="index.html#about">О студии</a>
+                <a href="schedule.html">Расписание</a>
+            </div>
+
+            <div class="footer__social">
+                <a href="https://vk.ru/oxxxyliza" target="_blank">
+                    ВКонтакте
+                </a>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Тренеры — YogaFlow</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+
+            <a href="index.html" class="logo">
+                <img src="images/logo.png"
+                     alt="Логотип YogaFlow"
+                     class="logo__image">
+
+                <span class="logo__text">YogaFlow</span>
+            </a>
+
+            <nav class="navigation">
+                <a href="index.html#schedule">Расписание</a>
+                <a href="index.html#directions">Направления</a>
+                <a href="trainers.html">Тренеры</a>
+                <a href="index.html#about">О студии</a>
+                <a href="index.html#prices">Цены</a>
+            </nav>
+
+            <a href="index.html#schedule" class="header__button">
+                Записаться
+            </a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="trainers-page">
+            <div class="container">
+
+                <div class="trainers-page__heading">
+
+                    <h1>Наши тренеры</h1>
+
+                    <p>
+                        Профессионалы, которые помогут Вам найти баланс
+                    </p>
+
+                </div>
+
+
+                <div class="trainers__list">
+
+                    <article class="trainer-card">
+
+                        <div class="trainer-card__info">
+
+                            <img src="images/trainer-1.png"
+                                 alt="Мария Иванова">
+
+                            <div>
+                                <h3>Мария Иванова</h3>
+                                <p>Опыт: 7 лет</p>
+                                <span>хатха-йога</span>
+                            </div>
+
+                        </div>
+
+                        <button class="trainer-card__button" data-trainer="0">
+							Подробнее о тренере
+						</button>
+                    </article>
+
+                    <article class="trainer-card">
+
+                        <div class="trainer-card__info">
+
+                            <img src="images/trainer-2.png"
+                                 alt="Мария Кузнецова">
+
+                            <div>
+                                <h3>Мария Кузнецова</h3>
+                                <p>Опыт: 5 лет</p>
+                                <span>Баланс-флоу</span>
+                            </div>
+
+                        </div>
+
+                        <button class="trainer-card__button" data-trainer="1">
+							Подробнее о тренере
+						</button>
+                    </article>
+
+
+                    <article class="trainer-card">
+
+                        <div class="trainer-card__info">
+
+                            <img src="images/trainer-3.png"
+                                 alt="Анна Дмитриева">
+
+                            <div>
+                                <h3>Анна Дмитриева</h3>
+                                <p>Опыт: 5 лет</p>
+                                <span>инь-йога</span>
+                            </div>
+
+                        </div>
+
+                        <button class="trainer-card__button" data-trainer="2">
+							Подробнее о тренере
+						</button>
+                    </article>
+
+
+                    <article class="trainer-card">
+
+                        <div class="trainer-card__info">
+
+                            <img src="images/trainer-4.png"
+                                 alt="Иван Петров">
+
+                            <div>
+                                <h3>Иван Петров</h3>
+                                <p>Опыт: 3 года</p>
+                                <span>йога для начинающих</span>
+                            </div>
+
+                        </div>
+
+                        <button class="trainer-card__button" data-trainer="3">
+							Подробнее о тренере
+						</button>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+<div class="modal" id="trainerModal">
+
+    <div class="modal__content">
+
+        <button class="modal__close" id="modalClose" aria-label="Закрыть">
+            &times;
+        </button>
+
+        <div class="modal__image">
+            <img id="modalImage" src="" alt="">
+        </div>
+
+        <div class="modal__info">
+
+            <p class="modal__subtitle">КОМАНДА YOGAFLOW</p>
+
+            <h2 id="modalName">Имя тренера</h2>
+
+            <p id="modalExperience"></p>
+
+            <p id="modalDirection"></p>
+
+            <div class="modal__divider"></div>
+
+            <h3>О тренере</h3>
+
+            <p id="modalDescription"></p>
+
+            <a href="index.html#schedule" class="modal__button">
+                Записаться на занятие
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="container footer__inner">
+
+            <div class="footer__links">
+                <a href="index.html#about">Контакты</a>
+            </div>
+
+            <div class="footer__social">
+                <a href="#">Соцсети</a>
+            </div>
+
+        </div>
+
+    </footer>
+<script>
+const trainers = [
+    {
+        name: "Мария Иванова",
+        experience: "Опыт работы: 7 лет",
+        direction: "Направление: Хатха-йога",
+        image: "images/trainer-1.png",
+        description: "Мария помогает ученикам освоить основы йоги, улучшить гибкость и научиться правильно выполнять асаны. Её занятия подходят для тех, кто хочет найти гармонию тела и разума."
+    },
+    {
+        name: "Мария Кузнецова",
+        experience: "Опыт работы: 5 лет",
+        direction: "Направление: Баланс-флоу",
+        image: "images/trainer-2.png",
+        description: "Мария проводит динамичные занятия, сочетая плавные движения и дыхательные практики. Помогает развивать баланс, концентрацию и координацию."
+    },
+    {
+        name: "Анна Дмитриева",
+        experience: "Опыт работы: 5 лет",
+        direction: "Направление: Инь-йога",
+        image: "images/trainer-3.png",
+        description: "Анна специализируется на спокойных практиках и расслаблении. Её занятия помогают снять напряжение, восстановить силы и уделить время себе."
+    },
+    {
+        name: "Иван Петров",
+        experience: "Опыт работы: 3 года",
+        direction: "Направление: Йога для начинающих",
+        image: "images/trainer-4.png",
+        description: "Иван помогает новичкам познакомиться с йогой, разобраться в базовых упражнениях и постепенно освоить правильную технику выполнения асан."
+    }
+];
+
+
+const modal = document.getElementById("trainerModal");
+const modalClose = document.getElementById("modalClose");
+
+const modalName = document.getElementById("modalName");
+const modalExperience = document.getElementById("modalExperience");
+const modalDirection = document.getElementById("modalDirection");
+const modalImage = document.getElementById("modalImage");
+const modalDescription = document.getElementById("modalDescription");
+
+const trainerButtons = document.querySelectorAll(".trainer-card__button");
+
+trainerButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        const trainerIndex = button.dataset.trainer;
+        const trainer = trainers[trainerIndex];
+
+        modalName.textContent = trainer.name;
+        modalExperience.textContent = trainer.experience;
+        modalDirection.textContent = trainer.direction;
+        modalImage.src = trainer.image;
+        modalImage.alt = trainer.name;
+        modalDescription.textContent = trainer.description;
+
+        modal.classList.add("is-open");
+
+    });
+
+});
+
+
+modalClose.addEventListener("click", () => {
+    modal.classList.remove("is-open");
+});
+
+
+modal.addEventListener("click", (event) => {
+
+    if (event.target === modal) {
+        modal.classList.remove("is-open");
+    }
+
+});
+
+document.addEventListener("keydown", (event) => {
+
+    if (event.key === "Escape") {
+        modal.classList.remove("is-open");
+    }
+
+});
+</script>
+
+</body>
+</html>
